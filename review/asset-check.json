@@ -1,0 +1,33 @@
+{
+  "compressedBytes": 5353600,
+  "stages": [
+    {
+      "stage": "Intact",
+      "depthM": 0,
+      "noseErrorMm": -0.015,
+      "fenderVerticesInWheelEnvelope": 0,
+      "minimumFenderEnvelopeClearanceMm": 132.4
+    },
+    {
+      "stage": "Light",
+      "depthM": 0.12,
+      "noseErrorMm": 0.025,
+      "fenderVerticesInWheelEnvelope": 0,
+      "minimumFenderEnvelopeClearanceMm": 110.6
+    },
+    {
+      "stage": "Medium",
+      "depthM": 0.45,
+      "noseErrorMm": 0.038,
+      "fenderVerticesInWheelEnvelope": 0,
+      "minimumFenderEnvelopeClearanceMm": 131.9
+    },
+    {
+      "stage": "Severe",
+      "depthM": 0.92,
+      "noseErrorMm": -0.03,
+      "fenderVerticesInWheelEnvelope": 0,
+      "minimumFenderEnvelopeClearanceMm": 83.3
+    }
+  ]
+}

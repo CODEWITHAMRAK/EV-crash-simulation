@@ -1,0 +1,8 @@
+node_modules/
+dist/
+authoring/model-sources/
+authoring/model-sources.zip
+/scripts/commit-current.mjs
+.env
+.env.*
+!.env.example

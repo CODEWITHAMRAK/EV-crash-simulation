@@ -1,0 +1,67 @@
+{
+  "width": 1280,
+  "height": 720,
+  "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [
+    {
+      "speed": 10,
+      "metrics": [
+        "6.94 kJ",
+        "10.0 km/h",
+        "5,000 N·s",
+        "67.0 m/s²"
+      ],
+      "depth": 0.0670495928587089,
+      "noseToWallMetres": -0.000007321639715840433,
+      "frontTireToWallMetres": 0.478137972383359
+    },
+    {
+      "speed": 50,
+      "metrics": [
+        "173.61 kJ",
+        "50.0 km/h",
+        "25,000 N·s",
+        "465.1 m/s²"
+      ],
+      "depth": 0.45953054428100604,
+      "noseToWallMetres": -0.0000369455369444438,
+      "frontTireToWallMetres": 0.2901416927862428
+    },
+    {
+      "speed": 120,
+      "metrics": [
+        "1000.00 kJ",
+        "120.0 km/h",
+        "60,000 N·s",
+        "1517.7 m/s²"
+      ],
+      "depth": 0.9088656998822353,
+      "noseToWallMetres": 0.00002841394858865698,
+      "frontTireToWallMetres": 0.11034640223803382
+    }
+  ],
+  "checks": [
+    "camera shortcuts",
+    "module B2 double-click and focus",
+    "independent X-ray",
+    "Follow offset measured during motion",
+    "repeated reset",
+    "battery-first contact leaves frontal damage at zero"
+  ],
+  "performance": {
+    "orbit": {
+      "frames": 120,
+      "meanMs": 16.67,
+      "p50Ms": 16.7,
+      "p95Ms": 17.4,
+      "meanFps": 60
+    },
+    "crash": {
+      "frames": 90,
+      "meanMs": 16.62,
+      "p50Ms": 16.7,
+      "p95Ms": 17.6,
+      "meanFps": 60.2
+    }
+  }
+}

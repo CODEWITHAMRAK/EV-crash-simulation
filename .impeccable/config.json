@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-16T13:25:06.835Z",
+        "reason": "agent reviewed: style.css L1546 is transitions-dev .t-shimmer active AI reasoning-stream sweep, domain-appropriate motion rather than decorative gradient text"
+      }
+    ]
+  }
+}
